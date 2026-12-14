@@ -190,7 +190,8 @@ var ITEMS=[
  {id:'adtech',r:4/3,t:'Adtech corporate ski event',m:'Stickers · Graphic Design',img:'media/adtech_s.webp',full:'media/adtech.webp'},
  {id:'plant',r:16/9,t:'The Plant That Grew Too Far',m:'Personal project · Cinema 4D Toon shader',pv:'media/pv_plant.mp4',po:'posters/s_plant.jpg',full:'media/plant.mp4',fp:'posters/plant_full.jpg',snd:1},
  {id:'logrus',r:16/9,t:'Logrus IT explainer',m:'Design and Motion',pv:'media/pv_logrus.mp4',po:'posters/s_logrus.jpg',full:'media/logrus.mp4',fp:'posters/logrus_full.jpg',snd:1},
- {id:'logos',r:1280/692,t:'Logos',m:'Earlier work',pv:'media/logos.mp4',po:'posters/s_logos.jpg',full:'media/logos.mp4',fp:'posters/s_logos.jpg'}
+ {id:'logos',r:1280/692,t:'Logos',m:'Earlier work',pv:'media/logos.mp4',po:'posters/s_logos.jpg',full:'media/logos.mp4',fp:'posters/s_logos.jpg'},
+ {id:'form',r:16/9,t:'FORM',m:'Character design · Illustration · 2D motion',pv:'media/pv_form.mp4',po:'posters/s_form.jpg',full:'../form/hero_preview.mp4',fp:'posters/form_full.jpg',snd:1}
 ];
 var cv=document.getElementById('cv'),nav=document.getElementById('nav'),hint=document.getElementById('hint');
 var W,H,T,PX,PY,px=0,py=0,vx=0,vy=0,els={},moved=0,down=false,lx,ly,lt,raf=0,inert=false;
@@ -200,7 +201,7 @@ function size(){
 }
 size();px=-PX*.45;py=-PY*.35;
 function key(i,j){return i+','+j}
-function idx(i,j){return(((i*2+j*3)%8)+8)%8}
+function idx(i,j){return(((i*2+j*4)%9)+9)%9}
 function make(i,j){
   var it=ITEMS[idx(i,j)],r=it.r,w=r>=1?T:T*r,h=r>=1?T/r:T;
   var a=document.createElement('div');a.className='t';a.tabIndex=0;a.setAttribute('role','button');a.setAttribute('aria-label',it.t);a.dataset.id=it.id;
