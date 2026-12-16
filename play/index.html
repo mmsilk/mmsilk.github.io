@@ -118,8 +118,8 @@
   html.playpage,html.playpage body{height:100%;overflow:hidden}
   body.playpage{overscroll-behavior:none}
   .page{max-width:none!important;container-type:normal!important}
-  .nav{height:4.4811vw!important;min-height:56px;padding:0 1.1792vw!important;font-size:clamp(11px,.78vw,15px)!important}
-  .nav .id{gap:8vw}.nav .menu{gap:3.2vw}
+  .nav{height:calc(4.4811*min(1vw,16.96px))!important;min-height:56px;padding:0 calc(1.1792*min(1vw,16.96px))!important;font-size:clamp(11px,calc(.78*min(1vw,16.96px)),15px)!important;max-width:1696px;margin:0 auto}
+  .nav .id{gap:calc(8*min(1vw,16.96px))}.nav .menu{gap:calc(3.2*min(1vw,16.96px))}
   #cv{position:relative;width:100%;overflow:hidden;cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none}
   #cv.drag{cursor:grabbing}
   .t{position:absolute;left:0;top:0;will-change:transform;cursor:pointer;outline:none}
