@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maria Silkina — UI/UX Designer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --fs-mono:clamp(11px,.78cqw,15px);--fs-h2:clamp(28px,2.4cqw,52px);--fs-display:clamp(64px,8.6cqw,170px);--fs-xl:clamp(40px,4.4cqw,88px);
+    --f-sans:'Inter Tight','Helvetica Neue',Arial,sans-serif;
+    --f-mono:'JetBrains Mono',ui-monospace,Menlo,Consolas,monospace;
+    --bg:#F6F5F0;--ink:#1B211C;--sub:#6B6A63;--rule:#D9D5C9;--ph:#E4E1D6;
+    --foot-bg:#1B211C;--foot-ink:#F6F5F0;--foot-sub:#A9A79D;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  body{background:var(--bg);color:var(--ink);font-family:var(--f-sans);min-width:900px;-webkit-font-smoothing:antialiased;}
+  a{color:inherit;text-decoration:none}
+  .menu a:hover{text-decoration:underline;text-underline-offset:.3em}
+  .tile:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+  .page{container-type:inline-size;width:100%;max-width:1696px;margin:0 auto;}
+  .nav{height:4.4811cqw;display:flex;align-items:center;padding:0 1.1792cqw;font-family:var(--f-mono);font-size:var(--fs-mono);letter-spacing:.04em;text-transform:uppercase;}
+  .nav .id{display:flex;gap:8cqw;align-items:center;}
+  .nav .id span:not(:first-child){color:var(--sub);}
+  .nav .menu{display:flex;gap:3.2cqw;margin-left:auto;}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:3.2cqw 1.1792cqw;margin:2.3585cqw 1.1792cqw 0;padding-bottom:8.2547cqw;}
+  .tile{display:block;min-width:0;}
+  .nm{font-family:var(--f-mono);font-size:var(--fs-mono);letter-spacing:.06em;text-transform:uppercase;margin-bottom:.7075cqw;}
+  .th{position:relative;aspect-ratio:16/9;background:var(--ph);overflow:hidden;}
+  .th video,.th img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .tile:hover .th video,.tile:hover .th img{transform:scale(1.04);}
+  .tags{display:flex;flex-wrap:wrap;gap:.6cqw;margin-top:1.1792cqw;}
+  .tags span{font-family:var(--f-mono);font-size:var(--fs-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--sub);border:1px solid var(--sub);border-radius:999px;padding:.45cqw 1.0cqw;line-height:1.2;white-space:nowrap;}
+
+
+  .hero{padding:2.0047cqw 1.1792cqw 0;}
+  .hero h1{font-weight:600;letter-spacing:-.02em;font-size:var(--fs-display);line-height:.95;}
+  .hero .tl{font-weight:400;letter-spacing:-.01em;font-size:var(--fs-h2);line-height:1.1;margin-top:1.4cqw;white-space:nowrap;}
+  .hero .bar{margin-top:4.6cqw;border-bottom:1px solid var(--ink);}
+  .sw{font-weight:400;letter-spacing:-.01em;font-size:var(--fs-xl);line-height:1;padding:5.2cqw 1.1792cqw 0;}
+  .grid{margin-top:2.8cqw;}
+  .footer{background:var(--foot-bg);color:var(--foot-ink);padding:5.3066cqw 1.1792cqw 6.4858cqw;}
+  .footer p{font-family:var(--f-mono);font-size:var(--fs-mono);text-transform:uppercase;letter-spacing:.06em;color:var(--foot-sub);margin-bottom:1.2972cqw;}
+  .footer b{font-family:var(--f-sans);font-weight:400;letter-spacing:-.02em;font-size:clamp(18px,1.3cqw,26px);line-height:1;}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="nav">
+    <div class="id"><a href="./">Maria Silkina</a><span>UI/UX Designer</span><span>Spain</span></div>
+    <div class="menu"><a href="./">Work</a><a href="mailto:msilkinadesign@gmail.com">Contact</a></div>
+  </div>
+
+  <div class="hero">
+    <h1>Maria Silkina</h1>
+    <div class="tl">UI/UX and product designer.</div>
+    <div class="bar"></div>
+  </div>
+  <div class="sw">Selected work</div>
+
+  <div class="grid">
+    <a class="tile" href="lesh/" aria-label="LESH"><p class="nm">LESH</p><div class="th"><img src="lesh/img/cover.webp" alt=""></div><div class="tags"><span>UX Research</span><span>UI Design</span><span>EdTech</span></div></a>
+    <a class="tile" href="jewelry-app/" aria-label="Custom Jewelry App"><p class="nm">Custom Jewelry App</p><div class="th"><img src="jewelry-app/img/cover.webp" alt=""></div><div class="tags"><span>UX Research</span><span>Mobile UI</span><span>3D</span></div></a>
+    <a class="tile" href="pagegazer/" aria-label="PageGazer"><p class="nm">PageGazer</p><div class="th"><video src="../media/pagegazer.mp4" autoplay muted loop playsinline preload="metadata"></video></div><div class="tags"><span>UI Design</span><span>UI Animation</span></div></a>
+    <a class="tile" href="celtic-mythology/" aria-label="Celtic Mythology"><p class="nm">Celtic Mythology</p><div class="th"><video src="../media/celtic.mp4" autoplay muted loop playsinline preload="metadata"></video></div><div class="tags"><span>Web Design</span><span>Illustration</span><span>Editorial Design</span></div></a>
+    <a class="tile" href="labvanced/" aria-label="Labvanced"><p class="nm">Labvanced</p><div class="th"><video src="../media/labvanced_loop.mp4" autoplay muted loop playsinline preload="metadata"></video></div><div class="tags"><span>UI Animation</span><span>Motion Design</span><span>SaaS</span></div></a>
+  </div>
+
+  <div class="footer"><p>Get in touch</p><b><a href="mailto:msilkinadesign@gmail.com" style="color:inherit;text-decoration:none">msilkinadesign@gmail.com</a></b></div>
+</div>
+</body>
+</html>
